@@ -1,0 +1,25 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body 
+{
+    margin: 0;
+    background-color: #464d65;
+;
+}
+
+h1
+{
+    font-size: 4rem;
+    color: whitesmoke;
+    text-align: center;
+}
+
+p
+{
+   font-size: 3rem;
+   color: whitesmoke;
+   text-align: center;
+}
